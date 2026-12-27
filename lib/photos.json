@@ -1,0 +1,428 @@
+{
+ "kitchens": [
+  {
+   "src": "kitchen-star-tile",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Star-pattern tile and butcher block"
+  },
+  {
+   "src": "kitchen-shaker",
+   "w": 1500,
+   "h": 1000,
+   "caption": "White shaker cabinets"
+  },
+  {
+   "src": "kitchen-two-tone",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Two-tone cabinets"
+  },
+  {
+   "src": "kitchen-curved-island",
+   "w": 1500,
+   "h": 1125,
+   "caption": "Island with open end shelves"
+  },
+  {
+   "src": "kitchen-open",
+   "w": 1500,
+   "h": 1000,
+   "caption": "Kitchen open to the living room"
+  },
+  {
+   "src": "kitchen-oven-wall",
+   "w": 922,
+   "h": 923,
+   "caption": "Built-in oven and subway tile"
+  },
+  {
+   "src": "kitchen-red-island",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Red island with granite top"
+  },
+  {
+   "src": "kitchen-granite-island",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Granite island, cabinets going in"
+  }
+ ],
+ "tile": [
+  {
+   "src": "kitchen-star-tile",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Star-pattern tile and butcher block"
+  },
+  {
+   "src": "backsplash-subway",
+   "w": 922,
+   "h": 915,
+   "caption": "Subway tile backsplash, before grout cleanup"
+  },
+  {
+   "src": "shower-glass",
+   "w": 600,
+   "h": 800,
+   "caption": "Glass shower with hexagon floor"
+  },
+  {
+   "src": "bath-wet-area",
+   "w": 922,
+   "h": 696,
+   "caption": "Tiled shower and tub area in progress"
+  },
+  {
+   "src": "tile-crew",
+   "w": 844,
+   "h": 1500,
+   "caption": "Setting a large-format tile floor"
+  },
+  {
+   "src": "during-shower",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Shower tile set, before the glass"
+  },
+  {
+   "src": "during-gray-shower",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Vertical tile shower in progress"
+  }
+ ],
+ "full-remodels": [
+  {
+   "src": "kitchen-open",
+   "w": 1500,
+   "h": 1000,
+   "caption": "Kitchen open to the living room"
+  },
+  {
+   "src": "kitchen-island-build",
+   "w": 1125,
+   "h": 1500,
+   "caption": "Angled island being built"
+  },
+  {
+   "src": "during-star",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Cabinets and counters going in"
+  },
+  {
+   "src": "framing-crew",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Framing a new wall"
+  },
+  {
+   "src": "framing-room",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Room opened up to the studs"
+  },
+  {
+   "src": "bar-wood-panel",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Stained wood panel under a bar"
+  },
+  {
+   "src": "floor-crew",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Flooring a full house"
+  },
+  {
+   "src": "house-exterior",
+   "w": 1500,
+   "h": 1000,
+   "caption": "Painted siding, shutters and door"
+  }
+ ],
+ "bathrooms": [
+  {
+   "src": "shower-glass",
+   "w": 600,
+   "h": 800,
+   "caption": "Glass shower with hexagon floor"
+  },
+  {
+   "src": "bath-vanity",
+   "w": 1000,
+   "h": 1500,
+   "caption": "White vanity with stone top"
+  },
+  {
+   "src": "bath-corner-tub",
+   "w": 1080,
+   "h": 1440,
+   "caption": "Corner tub and long vanity"
+  },
+  {
+   "src": "bath-vessel-sink",
+   "w": 1500,
+   "h": 1000,
+   "caption": "Vessel sink vanity"
+  },
+  {
+   "src": "bath-granite-vanity",
+   "w": 1500,
+   "h": 1125,
+   "caption": "Wood vanity with granite top"
+  },
+  {
+   "src": "bath-hall",
+   "w": 844,
+   "h": 1500,
+   "caption": "Marble-look tub surround"
+  },
+  {
+   "src": "bath-wet-area",
+   "w": 922,
+   "h": 696,
+   "caption": "Tiled shower and tub area in progress"
+  }
+ ],
+ "flooring": [
+  {
+   "src": "bath-hall",
+   "w": 844,
+   "h": 1500,
+   "caption": "Marble-look tub surround"
+  },
+  {
+   "src": "floor-bright-wood",
+   "w": 1500,
+   "h": 1125,
+   "caption": "Bright wood plank floor"
+  },
+  {
+   "src": "floor-gray-plank",
+   "w": 1500,
+   "h": 1125,
+   "caption": "Weathered gray planks"
+  },
+  {
+   "src": "floor-laying",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Planks going down in a hallway"
+  },
+  {
+   "src": "floor-hall",
+   "w": 1500,
+   "h": 1500,
+   "caption": "One floor from living room to hall"
+  },
+  {
+   "src": "floor-warm-plank",
+   "w": 844,
+   "h": 1500,
+   "caption": "Warm brown planks"
+  },
+  {
+   "src": "floor-crew",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Flooring a full house"
+  },
+  {
+   "src": "stairs-iron",
+   "w": 844,
+   "h": 1500,
+   "caption": "Wood treads with iron balusters"
+  }
+ ],
+ "screened-porches": [
+  {
+   "src": "during-porch",
+   "w": 844,
+   "h": 1500,
+   "caption": "Porch roof being framed"
+  },
+  {
+   "src": "porch-front",
+   "w": 1500,
+   "h": 844,
+   "caption": "Screened porch with a gable roof"
+  },
+  {
+   "src": "porch-side",
+   "w": 1500,
+   "h": 844,
+   "caption": "Screened porch from the yard"
+  },
+  {
+   "src": "porch-ladder",
+   "w": 1500,
+   "h": 844,
+   "caption": "Finishing the porch trim"
+  }
+ ],
+ "roofing": [
+  {
+   "src": "during-porch",
+   "w": 844,
+   "h": 1500,
+   "caption": "Porch roof being framed"
+  },
+  {
+   "src": "porch-rafters",
+   "w": 844,
+   "h": 1500,
+   "caption": "Rafters over a new porch"
+  },
+  {
+   "src": "roof-cover",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Roof frame over a raised deck"
+  }
+ ],
+ "additions": [
+  {
+   "src": "framing-crew",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Framing a new wall"
+  },
+  {
+   "src": "framing-room",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Room opened up to the studs"
+  },
+  {
+   "src": "room-french-doors",
+   "w": 534,
+   "h": 552,
+   "caption": "New drywall and French doors"
+  },
+  {
+   "src": "room-open",
+   "w": 960,
+   "h": 720,
+   "caption": "Long room before the floor"
+  },
+  {
+   "src": "deck-stairs",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Outdoor stairs to an upper deck"
+  },
+  {
+   "src": "porch-front",
+   "w": 1500,
+   "h": 844,
+   "caption": "Screened porch with a gable roof"
+  }
+ ],
+ "windows-doors": [
+  {
+   "src": "room-french-doors",
+   "w": 534,
+   "h": 552,
+   "caption": "New drywall and French doors"
+  },
+  {
+   "src": "room-open",
+   "w": 960,
+   "h": 720,
+   "caption": "Long room before the floor"
+  },
+  {
+   "src": "window-wall",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Wall opened up around a window"
+  }
+ ],
+ "trim-stairs": [
+  {
+   "src": "bar-wood-panel",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Stained wood panel under a bar"
+  },
+  {
+   "src": "stairs-iron",
+   "w": 844,
+   "h": 1500,
+   "caption": "Wood treads with iron balusters"
+  },
+  {
+   "src": "stairs-landing",
+   "w": 844,
+   "h": 1500,
+   "caption": "New treads and white risers"
+  },
+  {
+   "src": "stairs-risers",
+   "w": 844,
+   "h": 1500,
+   "caption": "Risers painted, treads next"
+  }
+ ],
+ "decks": [
+  {
+   "src": "deck-pool",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Poolside deck being extended"
+  },
+  {
+   "src": "deck-rail",
+   "w": 1500,
+   "h": 1500,
+   "caption": "White railing and wide steps"
+  },
+  {
+   "src": "deck-boards",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Replacing boards on a wraparound deck"
+  },
+  {
+   "src": "deck-frame",
+   "w": 1125,
+   "h": 1500,
+   "caption": "Deck frame with taped joists"
+  },
+  {
+   "src": "deck-stairs",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Outdoor stairs to an upper deck"
+  },
+  {
+   "src": "deck-posts",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Setting posts along a house"
+  }
+ ],
+ "painting": [
+  {
+   "src": "house-exterior",
+   "w": 1500,
+   "h": 1000,
+   "caption": "Painted siding, shutters and door"
+  },
+  {
+   "src": "crew-painting",
+   "w": 844,
+   "h": 1500,
+   "caption": "Rolling a wall in a Jones shirt"
+  },
+  {
+   "src": "drywall-stilts",
+   "w": 1500,
+   "h": 1500,
+   "caption": "Patching drywall before paint"
+  }
+ ]
+}

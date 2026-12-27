@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --font-disp: var(--font-archivo), "Arial Narrow", Arial, sans-serif;
+  /* brand is the roof blue of the logo, sky the blue of its lettering (for dark backgrounds). */
+  --color-brand: #245cac;
+  --color-brand-dark: #1a4685;
+  --color-sky: #58b4f2;
+  --color-ink: #0e1f38;
+  --color-char: #102440;
+  --color-mid: #536178;
+  --color-line: #d6deea;
+  --color-pale: #eef3f9;
+  --animate-fade: fade 0.5s both;
+  @keyframes fade { from { opacity: 0; scale: 1.05; } }
+}
+
+@utility wrap { width: min(1240px, 100% - 2 * clamp(18px, 4vw, 48px)); margin-inline: auto; }
+@utility section-y { padding-block: clamp(60px, 7.5vw, 108px); }
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 132px; }
+  body { @apply bg-white font-sans text-[17px]/[1.6] text-ink; overflow-x: clip; }
+  h1, h2, h3, h4 { @apply font-disp font-bold tracking-[-0.022em]; line-height: 1.08; text-wrap: balance; }
+  h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+  .on-dark :focus-visible { outline-color: #fff; }
+  .on-dark .bg-white :focus-visible { outline-color: var(--color-brand); }
+  dialog::backdrop { background: rgb(20 20 22 / 0.8); }
+  dialog[open] { animation: up 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+}
+@keyframes up { from { opacity: 0; translate: 0 24px; } }
+
+@layer components {
+  /* Hero: four real jobs side by side. The open one takes most of the width. */
+  .rooms { display: flex; gap: 10px; height: clamp(430px, 46vw, 600px); }
+  .rooms > * { flex: 1 1 0; min-width: 0; transition: flex-grow 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .rooms > [data-open="true"] { flex-grow: 5.5; }
+
+  /* Finished-projects grid: columns always end level. */
+  .shots { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 1fr); grid-auto-columns: minmax(0, 1fr); gap: 14px; height: clamp(520px, 62vw, 780px); }
+  .shots > * { grid-row: span 4; }
+  .shots > :nth-child(4n + 2), .shots > :nth-child(4n + 3) { grid-row: span 3; }
+
+  .no-bar { scrollbar-width: none; }
+  .no-bar::-webkit-scrollbar { display: none; }
+
+  @media (max-width: 767px) {
+    .rooms { height: 380px; gap: 6px; }
+    .shots { grid-template-rows: repeat(14, 1fr); gap: 10px; height: 920px; }
+  }
+}
+
+/* Set by <Reveal/> on things below the fold only, so nothing is hidden without JS. */
+[data-rv="wait"] { opacity: 0; translate: 0 26px; }
+[data-rv="in"] { transition: opacity 0.7s, translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
