@@ -1,0 +1,8 @@
+:HL["/Jones-Dream-Home-Renovations/_next/static/chunks/3f3piuaq73rrl.css","style"]
+:HL["/Jones-Dream-Home-Renovations/_next/static/media/archivo-s.p.19-qbk7ysrnnz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Jones-Dream-Home-Renovations/_next/static/media/figtree-s.p.44xuxjx07qeui.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Jones-Dream-Home-Renovations/img/bath-vanity.webp","image",{"fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"bathrooms","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"services","h":262208,"c":"$Q2"}]]
+0:{"b":"OKNKhvOlC3bCMWD6cex3i","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
